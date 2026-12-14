@@ -1,0 +1,14 @@
+{
+  "name": "md-browser",
+  "owner": {
+    "name": "MrSimmo"
+  },
+  "description": "md-browser: a file browser and markdown viewer pane for Claude Code.",
+  "plugins": [
+    {
+      "name": "md-browser",
+      "source": "./md-browser",
+      "description": "Browse files in a pane beside the chat and read markdown files rendered, starting in the working directory."
+    }
+  ]
+}

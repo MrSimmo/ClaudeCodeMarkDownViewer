@@ -1,0 +1,10 @@
+{
+  "name": "md-browser",
+  "version": "0.1.0",
+  "description": "Browse files in a pane beside the chat and read markdown files rendered, starting in the working directory.",
+  "types": "./types/index.d.ts",
+  "license": "MIT",
+  "author": {
+    "name": "MrSimmo"
+  }
+}
